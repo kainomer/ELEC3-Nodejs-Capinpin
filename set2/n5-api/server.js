@@ -1,7 +1,7 @@
-// Name: Your Full Name
-// Section: IV-BSIT _
+// Name: Capinpin, Patricia R.
+// Section: IV-BSIT-A
 // Activity: N5 - REST-style API (students)
-// Date: November __, 2026
+// Date: November 30, 2026
 
 const http = require('http');
 
