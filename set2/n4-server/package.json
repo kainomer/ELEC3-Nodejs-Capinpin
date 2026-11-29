@@ -4,6 +4,6 @@
   "description": "N4 - Basic HTTP server",
   "main": "server.js",
   "scripts": { "start": "node server.js" },
-  "author": "Your Full Name",
+  "author": "Capinpin, Patricia R.",
   "license": "ISC"
 }
