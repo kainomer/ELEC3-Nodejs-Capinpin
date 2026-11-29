@@ -1,7 +1,7 @@
 // Name: Capinpin, Patricia R.
-// Section: IV-BSIT A
+// Section: IV-BSIT-A
 // Activity: N6 - Middleware and API Testing
-// Date: November 18, 2026
+// Date: November 30, 2026
 
 const http = require('http');
 
