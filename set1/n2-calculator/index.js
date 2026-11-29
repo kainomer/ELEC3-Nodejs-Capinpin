@@ -3,6 +3,7 @@
 // Activity: N2 - Modular Calculator
 // Date: November 18, 2026
 
+// Usage: node index.js <add|subtract|multiply|divide|average> <number1> <number2>
 const os = require('os');                          // built-in module
 const operations = require('./operations');        // my own module
 const { formatResult } = require('./formatter');   // my own module
