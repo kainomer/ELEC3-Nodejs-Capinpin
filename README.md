@@ -44,3 +44,51 @@ node index.js list
 
 ### N3 - File Manager
 ![N3 list](set1/n3-file-manager/screenshots/list.png)
+
+---
+
+## Set 2
+
+### N4 - Basic HTTP Server
+**Folder:** `set2/n4-server`
+
+How to run: `cd set2/n4-server` then `node server.js`, then open http://localhost:8000
+
+Routes: `/`, `/about`, `/contact`, and any other URL shows 404.
+
+![Home](set2/n4-server/screenshots/home.png)
+![About](set2/n4-server/screenshots/about.png)
+![Contact](set2/n4-server/screenshots/contact.png)
+![404](set2/n4-server/screenshots/404.png)
+
+### N5 - REST-style API (students)
+**Folder:** `set2/n5-api`
+
+How to run: `cd set2/n5-api` then `node server.js` (port 3000)
+
+| Method | URL | Description |
+|---|---|---|
+| GET | /api/students | Get all students |
+| GET | /api/students/:id | Get one student |
+| POST | /api/students | Add a student (201) |
+| PUT | /api/students/:id | Update a student |
+| DELETE | /api/students/:id | Delete a student |
+
+![GET all](set2/n5-api/screenshots/get_all.png)
+![Not found](set2/n5-api/screenshots/get_not_found.png)
+
+### N6 - Middleware
+**Folder:** `set2/n6-middleware`
+
+How to run: `cd set2/n6-middleware` then `node server.js` (port 3000)
+
+Middleware chain: `logger` → `jsonHeader` → `handleRoutes`. Tested using Thunder Client in VS Code.
+
+![GET all](set2/n6-middleware/screenshots/get_all.png)
+![GET one](set2/n6-middleware/screenshots/get_one.png)
+![POST](set2/n6-middleware/screenshots/post.png)
+![PUT](set2/n6-middleware/screenshots/put.png)
+![DELETE](set2/n6-middleware/screenshots/delete.png)
+![Logger output](set2/n6-middleware/screenshots/logger.png)
+
+Written explanation: `set2/n6-middleware/N6_answers.docx`

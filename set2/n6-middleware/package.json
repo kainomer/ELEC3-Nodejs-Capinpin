@@ -1,0 +1,9 @@
+{
+  "name": "n6-middleware",
+  "version": "1.0.0",
+  "description": "N6 - Middleware and API testing",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "author": "Capinpin, Patricia R.",
+  "license": "ISC"
+}
