@@ -11,9 +11,9 @@
 | N1 | Project setup and package management with npm and package.json | [set1/n1-setup](set1/n1-setup) |
 | N2 | Modular calculator using require() and module.exports | [set1/n2-calculator](set1/n2-calculator) |
 | N3 | File manager that creates, reads, updates, deletes and lists files using fs and path | [set1/n3-file-manager](set1/n3-file-manager) |
-| N4 | Basic HTTP server (Set 2) | set2/n4-server |
-| N5 | REST-style API (Set 2) | set2/n5-api |
-| N6 | Middleware and API testing (Set 2) | set2/n6-middleware |
+| N4 | Basic HTTP server (Set 2) | [set2/n4-server](set2/n4-server) |
+| N5 | REST-style API (Set 2) | [set2/n5-api](set2/n5-api) |
+| N6 | Middleware and API testing (Set 2) | [set2/n6-middleware](set2/n6-middleware) |
 
 ## How to run
 
